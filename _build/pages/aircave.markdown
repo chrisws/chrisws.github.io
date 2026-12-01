@@ -26,6 +26,23 @@ You may also share the maze with a friend by creating a QR code. Your friend sca
 
 ### Release history
 
+14 July 2025 (Version 1.14)
+
+- Added a mini 3D raycaster preview in the top-left corner of the map view, so you can see the 3D perspective while in map mode
+- Added a minimap overlay in the top-right corner of the 3D raycaster view, showing your position and the goal
+- Added power-up cells: extra time, coin multiplier, and reveal path
+- Added haptic feedback on coin pickup and invalid moves
+- Added spatial audio: coin sounds now scale with distance
+- Added maze loops for more interesting navigation with multiple routes
+- Added an onboarding tutorial for first-time players
+- Added game resume: if the app is backgrounded, you can pick up where you left off
+- Added achievements and stats tracking
+- Added a Kalman filter for smoother compass tracking in the 3D view
+- Updated layout to handle phone notches and navigation bars correctly
+- Migrated to FusedLocationProvider for improved GPS handling
+- Extracted game engine from the view layer for better maintainability
+- Added unit tests for core game logic
+
 10 July 2024 (Version 1.12)
 
 - Updated build for google play compliance
